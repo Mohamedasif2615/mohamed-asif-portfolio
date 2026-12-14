@@ -19,7 +19,7 @@ const heroIntro =
 
 export default function Hero() {
   return (
-    <section id="top" aria-labelledby="hero-heading" className="relative isolate overflow-hidden pt-28 pb-20 sm:pt-32 md:pb-28 lg:min-h-[100svh] lg:pt-36">
+    <section id="top" aria-labelledby="hero-heading" className="relative isolate overflow-hidden flex flex-col pt-28 sm:pt-32 lg:min-h-[100svh] lg:pt-24">
       {/* Background layers */}
       <div aria-hidden="true" className="absolute inset-0 -z-10">
         <div className="grid-bg absolute inset-0 [mask-image:radial-gradient(ellipse_70%_60%_at_50%_30%,#000_40%,transparent_100%)]" />
@@ -29,9 +29,9 @@ export default function Hero() {
         <div className="absolute inset-x-0 bottom-0 h-40 bg-gradient-to-b from-transparent to-ink-900" />
       </div>
 
-      <div className="container-x grid items-center gap-14 lg:grid-cols-[1.1fr_0.9fr] lg:gap-10">
+      <div className="container-x grid flex-1 items-center gap-14 lg:grid-cols-[1.1fr_0.9fr] lg:gap-10">
         {/* Copy */}
-        <div>
+        <div className="lg:py-12">
           <motion.div {...item(0.1)} className="inline-flex items-center gap-2.5 rounded-full border border-slate-200 bg-white py-1.5 pl-2 pr-4 text-[13px] font-medium text-slate-800 shadow-[0_6px_20px_-8px_rgb(0_0_0/0.5)]">
             <span aria-hidden="true" className="grid h-5 w-5 place-items-center rounded-full bg-emerald-200/80">
               <span className="h-2.5 w-2.5 rounded-full bg-emerald-500" />
@@ -94,19 +94,19 @@ export default function Hero() {
           initial={{ opacity: 0, y: 32 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.9, delay: 0.3, ease }}
-          className="relative mx-auto w-full max-w-[22rem] self-end sm:max-w-[28rem] lg:max-w-[34rem]"
+          className="relative mx-auto w-full max-w-[24rem] self-end sm:max-w-[30rem] lg:max-w-[min(40rem,calc((100svh-7rem)*0.75))]"
         >
           <div aria-hidden="true" className="absolute inset-x-[4%] top-[6%] bottom-[14%] rounded-full bg-electric/45 blur-[90px]" />
           <img
             src={photo800}
             srcSet={`${photo480} 480w, ${photo800} 800w`}
-            sizes="(min-width: 1024px) 544px, (min-width: 640px) 448px, 352px"
+            sizes="(min-width: 1024px) 600px, (min-width: 640px) 448px, 352px"
             alt="Mohamed Asif A in a navy suit"
             width="800"
             height="1067"
             fetchPriority="high"
             decoding="async"
-            className="relative block h-auto w-full [mask-image:linear-gradient(to_bottom,#000_82%,transparent)]"
+            className="relative block h-auto w-full"
           />
         </motion.div>
       </div>
