@@ -195,7 +195,7 @@ export const featuredProject = {
    * "coming soon" to active links automatically.
    * Example: githubUrl: 'https://github.com/Mohamedasif2615/medireach'
    */
-  githubUrl: null,
+  githubUrl: 'https://github.com/kevinfannex/FinalYear_project-medireach',
   liveUrl: null,
   /*
    * Optional screenshot: drop an image into /public (e.g. /medireach-preview.webp)
