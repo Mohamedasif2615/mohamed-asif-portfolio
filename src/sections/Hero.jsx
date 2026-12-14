@@ -115,17 +115,17 @@ export default function Hero() {
           onPointerMove={handleTilt}
           onPointerLeave={resetTilt}
           style={{ perspective: 1100 }}
-          className="relative mx-auto w-full max-w-[22rem] self-end sm:max-w-[26rem] lg:max-w-[min(34rem,calc((100svh-7rem)*0.647))]"
+          className="relative mx-auto w-full max-w-[22rem] self-end sm:max-w-[26rem] lg:max-w-[min(32rem,calc((100svh-9rem)*0.95))]"
         >
           <motion.div className="relative" style={{ rotateX, rotateY, transformStyle: 'preserve-3d' }}>
             <div aria-hidden="true" className="absolute inset-x-[4%] top-[6%] bottom-[14%] rounded-full bg-electric/55 blur-[90px]" style={{ transform: 'translateZ(-90px)' }} />
             <img
               src={photo800}
               srcSet={`${photo480} 480w, ${photo800} 634w`}
-              sizes="(min-width: 1024px) 544px, (min-width: 640px) 416px, 352px"
+              sizes="(min-width: 1024px) 512px, (min-width: 640px) 416px, 352px"
               alt="Mohamed Asif A in a navy suit"
               width="634"
-              height="980"
+              height="618"
               fetchPriority="high"
               decoding="async"
               className="relative block h-auto w-full"
