@@ -3,9 +3,8 @@ import { ArrowRight, Download, Mail, MapPin, Clock, Plane } from 'lucide-react';
 import TechBackground from '../components/TechBackground';
 import SocialIcons from '../components/SocialIcons';
 import { profile } from '../data/portfolio';
-import photo480 from '../assets/mohamed-asif-480.webp';
-import photo800 from '../assets/mohamed-asif-800.webp';
-import photoJpg from '../assets/mohamed-asif-800.jpg';
+import photo480 from '../assets/mohamed-asif-cutout-480.webp';
+import photo800 from '../assets/mohamed-asif-cutout-800.webp';
 
 const ease = [0.22, 1, 0.36, 1];
 const item = (delay) => ({
@@ -17,18 +16,6 @@ const item = (delay) => ({
 const heroTitle = 'Software Developer | React.js | JavaScript';
 const heroIntro =
   'Software developer with a B.Tech in Artificial Intelligence and Data Science, building responsive React.js interfaces and database-backed web applications through internship experience and personal projects.';
-
-/* Technologies taken from the resume only. Positions are anchored to the container edges
-   (never centred with a negative translate) so the pills cannot overflow the screen on mobile. */
-const techPills = [
-  { label: 'React.js', pos: 'left-0 top-[15%]', float: 'float-a' },
-  { label: 'JavaScript', pos: 'right-[6%] top-[2%]', float: 'float-b' },
-  { label: 'Node.js', pos: 'right-0 top-[33%]', float: 'float-c' },
-  { label: 'PostgreSQL', pos: 'right-[1%] bottom-[20%]', float: 'float-a' },
-  { label: 'Python', pos: 'left-[1%] bottom-[27%]', float: 'float-b' },
-  { label: 'HTML5', pos: 'left-[16%] bottom-[3%]', float: 'float-c' },
-  { label: 'CSS3', pos: 'right-[24%] bottom-[0%]', float: 'float-b' },
-];
 
 export default function Hero() {
   return (
@@ -102,50 +89,25 @@ export default function Hero() {
           </motion.div>
         </div>
 
-        {/* Circular portrait with floating technology labels */}
+        {/* Cut-out portrait standing over a soft blue glow */}
         <motion.div
-          initial={{ opacity: 0, scale: 0.96, y: 20 }}
-          animate={{ opacity: 1, scale: 1, y: 0 }}
+          initial={{ opacity: 0, y: 32 }}
+          animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.9, delay: 0.3, ease }}
-          className="relative mx-auto aspect-square w-full max-w-[21rem] sm:max-w-[26rem] lg:max-w-[30rem]"
+          className="relative mx-auto w-full max-w-[22rem] self-end sm:max-w-[28rem] lg:max-w-[34rem]"
         >
-          {/* Navy stage behind the portrait */}
-          <div
-            aria-hidden="true"
-            className="absolute inset-[3%] rounded-full border border-[#94aadc]/20 bg-gradient-to-br from-[#093e78] via-[#0d1a2e] to-[#0b0b0c] shadow-[0_30px_80px_-20px_rgb(0_0_0/0.6)]"
+          <div aria-hidden="true" className="absolute inset-x-[4%] top-[6%] bottom-[14%] rounded-full bg-electric/45 blur-[90px]" />
+          <img
+            src={photo800}
+            srcSet={`${photo480} 480w, ${photo800} 800w`}
+            sizes="(min-width: 1024px) 544px, (min-width: 640px) 448px, 352px"
+            alt="Mohamed Asif A in a navy suit"
+            width="800"
+            height="1067"
+            fetchPriority="high"
+            decoding="async"
+            className="relative block h-auto w-full [mask-image:linear-gradient(to_bottom,#000_82%,transparent)]"
           />
-          {/* Dashed orbit */}
-          <div aria-hidden="true" className="absolute inset-[9%] rounded-full border border-dashed border-[#94aadc]/22" />
-
-          {/* Portrait: dark teal outer ring, light teal inner ring */}
-          <div className="absolute inset-[17%] rounded-full border-[3px] border-[#093e78] p-[5px] shadow-[0_22px_50px_-12px_rgb(9_62_120/0.55)]">
-            <div className="h-full w-full rounded-full border-[3px] border-[#6faef2] p-[3px]">
-              <div className="h-full w-full overflow-hidden rounded-full bg-white">
-                <picture>
-                  <source type="image/webp" srcSet={`${photo480} 480w, ${photo800} 800w`} sizes="(min-width: 1024px) 320px, 240px" />
-                  <img
-                    src={photoJpg}
-                    alt="Portrait of Mohamed Asif A in a navy suit"
-                    width="800"
-                    height="999"
-                    fetchPriority="high"
-                    decoding="async"
-                    className="h-full w-full object-cover"
-                    style={{ objectPosition: '50% 16%' }}
-                  />
-                </picture>
-              </div>
-            </div>
-          </div>
-
-          {/* Floating technology labels */}
-          <ul aria-label="Technologies" className="m-0 list-none p-0">
-            {techPills.map((t) => (
-              <li key={t.label} className={`absolute z-10 ${t.pos}`}>
-                <span className={`tech-pill ${t.float}`}>{t.label}</span>
-              </li>
-            ))}
-          </ul>
         </motion.div>
       </div>
     </section>
