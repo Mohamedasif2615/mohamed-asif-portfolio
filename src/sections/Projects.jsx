@@ -6,7 +6,7 @@ import Reveal from '../components/Reveal';
 import SpotlightCard from '../components/SpotlightCard';
 import TechIcon from '../components/TechIcon';
 import Icon from '../components/Icon';
-import { featuredProject as p, profile } from '../data/portfolio';
+import { featuredProject as p, moreProjects, profile } from '../data/portfolio';
 
 function LinkButton({ href, children, icon, primary }) {
   if (!href) {
@@ -163,9 +163,9 @@ export default function Projects() {
       <div className="container-x">
         <SectionHeading
           id="projects-heading"
-          eyebrow="Featured project"
+          eyebrow="Projects"
           title="Real software, shipped end to end."
-          intro="A full-stack healthcare platform I architected, built, secured and deployed across the complete development lifecycle."
+          intro="A full-stack healthcare platform and an AI-powered study assistant, built from the ground up."
         />
 
         <article aria-labelledby="medireach-title" className="space-y-6">
@@ -262,6 +262,40 @@ export default function Projects() {
             </Reveal>
           </div>
         </article>
+
+        {moreProjects.map((m) => (
+          <Reveal key={m.id} className="mt-12">
+            <article aria-labelledby={`${m.id}-title`} className="grid gap-8 rounded-3xl border border-line bg-gradient-to-br from-ink-850 to-ink-900 p-6 sm:p-8 lg:grid-cols-2 lg:gap-12 lg:p-12">
+              <div>
+                <span className="rounded-full bg-electric-deep px-3 py-1 text-xs font-semibold text-white">{m.category}</span>
+                <h3 id={`${m.id}-title`} className="mt-5 text-3xl font-semibold text-white sm:text-4xl">{m.name}</h3>
+                <p className="mt-2 text-lg font-medium text-electric-bright">{m.subtitle}</p>
+                <p className="mt-5 leading-relaxed text-muted">{m.description}</p>
+                <ul className="mt-7 flex flex-wrap gap-2">
+                  {m.stack.map((s) => (
+                    <li key={s.name} className="chip !py-1.5 !text-white/90">
+                      <TechIcon name={s.icon} size={14} /> {s.name}
+                    </li>
+                  ))}
+                </ul>
+                <div className="mt-8 flex flex-wrap gap-3">
+                  {m.liveUrl && (
+                    <LinkButton href={m.liveUrl} primary icon={<ExternalLink size={16} aria-hidden="true" />}>Live Demo</LinkButton>
+                  )}
+                  <LinkButton href={m.githubUrl} icon={<FaGithub size={16} aria-hidden="true" />}>GitHub Repository</LinkButton>
+                </div>
+              </div>
+              <ul className="space-y-4 self-center">
+                {m.highlights.map((h) => (
+                  <li key={h} className="flex gap-3 text-sm leading-relaxed text-muted">
+                    <CheckCircle2 size={18} aria-hidden="true" className="mt-0.5 shrink-0 text-electric-bright" />
+                    <span>{h}</span>
+                  </li>
+                ))}
+              </ul>
+            </article>
+          </Reveal>
+        ))}
       </div>
     </section>
   );

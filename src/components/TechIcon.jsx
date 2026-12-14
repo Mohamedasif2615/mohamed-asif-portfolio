@@ -1,7 +1,7 @@
 import {
   SiJavascript, SiPython, SiHtml5, SiCss, SiReact, SiVite, SiNodedotjs, SiExpress,
   SiPostgresql, SiNeon, SiJsonwebtokens, SiGit, SiGithub, SiPostman, SiVercel,
-  SiRender, SiCloudflare,
+  SiRender, SiCloudflare, SiStreamlit, SiGooglegemini,
 } from 'react-icons/si';
 import { FaJava } from 'react-icons/fa6';
 import { VscVscode } from 'react-icons/vsc';
@@ -32,6 +32,9 @@ const registry = {
   vercel: { Icon: SiVercel, color: '#FFFFFF' },
   render: { Icon: SiRender, color: '#FFFFFF' },
   cloudflare: { Icon: SiCloudflare, color: '#F38020' },
+  streamlit: { Icon: SiStreamlit, color: '#FF4B4B' },
+  gemini: { Icon: SiGooglegemini, color: '#8E75F0' },
+  vectordb: { Icon: Network, color: '#6AA8FF' },
   // Concepts (no official logo) — rendered with neutral line icons
   responsive: { Icon: Smartphone, color: '#6AA8FF' },
   uiux: { Icon: PenTool, color: '#6AA8FF' },

@@ -185,6 +185,31 @@ export const featuredProject = {
   previewImage: null,
 };
 
+export const moreProjects = [
+  {
+    id: 'youtube-lecture-assistant',
+    name: 'YouTube Lecture Assistant',
+    category: 'AI Application',
+    subtitle: 'Question answering over lecture transcripts',
+    description:
+      'A local Retrieval-Augmented Generation (RAG) app that indexes captioned YouTube lectures and answers questions with timestamped citations.',
+    stack: [
+      { name: 'Python', icon: 'python' },
+      { name: 'Streamlit', icon: 'streamlit' },
+      { name: 'Google Gemini', icon: 'gemini' },
+      { name: 'ChromaDB', icon: 'vectordb' },
+    ],
+    highlights: [
+      'Splits transcripts into timestamped chunks of about 45 seconds.',
+      'Stores Gemini embeddings in a local ChromaDB vector database.',
+      'Answers from retrieved excerpts, with links to the cited moments.',
+      'Searches the current video or all indexed videos.',
+    ],
+    githubUrl: 'https://github.com/Mohamedasif2615/YouTube-Lecture-Assistant',
+    liveUrl: null,
+  },
+];
+
 export const experience = [
   {
     type: 'software',
