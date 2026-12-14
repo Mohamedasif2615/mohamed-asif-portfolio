@@ -1,4 +1,4 @@
-import { motion, useMotionValue, useReducedMotion, useSpring } from 'framer-motion';
+import { motion } from 'framer-motion';
 import { ArrowRight, Download, Mail, MapPin, Clock, Plane } from 'lucide-react';
 import TechBackground from '../components/TechBackground';
 import SocialIcons from '../components/SocialIcons';
@@ -18,24 +18,6 @@ const heroIntro =
   'Software developer with a B.Tech in Artificial Intelligence and Data Science, building responsive React.js interfaces and database-backed web applications through internship experience and personal projects.';
 
 export default function Hero() {
-  // 3D tilt: the portrait turns gently towards the mouse
-  const reduceMotion = useReducedMotion();
-  const tiltX = useMotionValue(0);
-  const tiltY = useMotionValue(0);
-  const rotateX = useSpring(tiltX, { stiffness: 120, damping: 18 });
-  const rotateY = useSpring(tiltY, { stiffness: 120, damping: 18 });
-
-  const handleTilt = (e) => {
-    if (reduceMotion || e.pointerType !== 'mouse') return;
-    const r = e.currentTarget.getBoundingClientRect();
-    tiltY.set(((e.clientX - r.left) / r.width - 0.5) * 22);
-    tiltX.set((0.5 - (e.clientY - r.top) / r.height) * 14);
-  };
-  const resetTilt = () => {
-    tiltX.set(0);
-    tiltY.set(0);
-  };
-
   return (
     <section id="top" aria-labelledby="hero-heading" className="relative isolate overflow-hidden flex flex-col pt-28 sm:pt-32 lg:min-h-[100svh] lg:pt-24">
       {/* Background layers */}
@@ -107,31 +89,25 @@ export default function Hero() {
           </motion.div>
         </div>
 
-        {/* 3D portrait: rim-lit cut-out that tilts over a soft glow */}
+        {/* Portrait: clean cut-out with a soft glow behind it */}
         <motion.div
-          initial={{ opacity: 0, y: 32 }}
+          initial={{ opacity: 0, y: 24 }}
           animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.9, delay: 0.3, ease }}
-          onPointerMove={handleTilt}
-          onPointerLeave={resetTilt}
-          style={{ perspective: 1100 }}
-          className="relative mx-auto w-full max-w-[22rem] self-end sm:max-w-[26rem] lg:max-w-[min(32rem,calc((100svh-9rem)*0.95))]"
+          transition={{ duration: 0.8, delay: 0.3, ease }}
+          className="relative mx-auto w-full max-w-[22rem] self-end sm:max-w-[26rem] lg:max-w-[min(32rem,calc((100svh-9rem)*0.8))]"
         >
-          <motion.div className="relative" style={{ rotateX, rotateY, transformStyle: 'preserve-3d' }}>
-            <div aria-hidden="true" className="absolute inset-x-[4%] top-[6%] bottom-[14%] rounded-full bg-electric/55 blur-[90px]" style={{ transform: 'translateZ(-90px)' }} />
-            <img
-              src={photo800}
-              srcSet={`${photo480} 480w, ${photo800} 634w`}
-              sizes="(min-width: 1024px) 512px, (min-width: 640px) 416px, 352px"
-              alt="Mohamed Asif A in a navy suit"
-              width="634"
-              height="618"
-              fetchPriority="high"
-              decoding="async"
-              className="relative block h-auto w-full"
-                style={{ transform: 'translateZ(50px)', filter: 'drop-shadow(-30px 24px 30px rgb(0 0 0 / 0.75)) drop-shadow(0 0 28px rgb(27 98 179 / 0.45))' }}
-            />
-          </motion.div>
+          <div aria-hidden="true" className="absolute inset-x-[10%] top-[10%] bottom-[20%] rounded-full bg-electric/30 blur-[80px]" />
+          <img
+            src={photo800}
+            srcSet={`${photo480} 480w, ${photo800} 634w`}
+            sizes="(min-width: 1024px) 512px, (min-width: 640px) 416px, 352px"
+            alt="Mohamed Asif A in a navy suit"
+            width="634"
+            height="763"
+            fetchPriority="high"
+            decoding="async"
+            className="relative block h-auto w-full"
+          />
         </motion.div>
       </div>
     </section>
