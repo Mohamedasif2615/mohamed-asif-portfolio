@@ -32,7 +32,7 @@ export default function Experience() {
                 <span
                   className={`absolute left-0 top-0 grid h-11 w-11 place-items-center rounded-xl border md:h-[3.25rem] md:w-[3.25rem] ${
                     software
-                      ? 'border-electric/50 bg-electric text-white shadow-[0_0_30px_-4px_rgb(59_139_255/0.7)]'
+                      ? 'border-electric/50 bg-electric text-white shadow-[0_0_30px_-4px_rgb(27_98_179/0.7)]'
                       : 'border-line-strong bg-ink-800 text-muted'
                   }`}
                 >

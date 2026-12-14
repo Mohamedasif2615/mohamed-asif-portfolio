@@ -112,14 +112,14 @@ export default function Hero() {
           {/* Navy stage behind the portrait */}
           <div
             aria-hidden="true"
-            className="absolute inset-[3%] rounded-full border border-[#94aadc]/20 bg-gradient-to-br from-[#101c3d] via-[#0b1330] to-[#080f24] shadow-[0_30px_80px_-20px_rgb(0_0_0/0.6)]"
+            className="absolute inset-[3%] rounded-full border border-[#94aadc]/20 bg-gradient-to-br from-[#093e78] via-[#0d1a2e] to-[#0b0b0c] shadow-[0_30px_80px_-20px_rgb(0_0_0/0.6)]"
           />
           {/* Dashed orbit */}
           <div aria-hidden="true" className="absolute inset-[9%] rounded-full border border-dashed border-[#94aadc]/22" />
 
           {/* Portrait: dark teal outer ring, light teal inner ring */}
-          <div className="absolute inset-[17%] rounded-full border-[3px] border-[#0f5d68] p-[5px] shadow-[0_22px_50px_-12px_rgb(7_40_46/0.55)]">
-            <div className="h-full w-full rounded-full border-[3px] border-[#8fd6d9] p-[3px]">
+          <div className="absolute inset-[17%] rounded-full border-[3px] border-[#093e78] p-[5px] shadow-[0_22px_50px_-12px_rgb(9_62_120/0.55)]">
+            <div className="h-full w-full rounded-full border-[3px] border-[#6faef2] p-[3px]">
               <div className="h-full w-full overflow-hidden rounded-full bg-white">
                 <picture>
                   <source type="image/webp" srcSet={`${photo480} 480w, ${photo800} 800w`} sizes="(min-width: 1024px) 320px, 240px" />

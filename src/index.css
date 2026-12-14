@@ -5,11 +5,11 @@
   --font-display: 'Sora', 'Inter', ui-sans-serif, system-ui, sans-serif;
   --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
 
-  --color-ink-950: #040816;
-  --color-ink-900: #070d1f;
-  --color-ink-850: #0a1229;
-  --color-ink-800: #0e1834;
-  --color-ink-700: #16234a;
+  --color-ink-950: #050506;
+  --color-ink-900: #0b0b0c;
+  --color-ink-850: #0d1420;
+  --color-ink-800: #101c2e;
+  --color-ink-700: #132a48;
   --color-line: rgb(148 170 220 / 0.13);
   --color-line-strong: rgb(148 170 220 / 0.24);
 
@@ -17,10 +17,11 @@
   --color-muted: #a7b4cf;
   --color-subtle: #8090b2;
 
-  --color-electric: #3b8bff;
-  --color-electric-bright: #6aa8ff;
-  --color-electric-deep: #1f5fd6;
-  --color-cyan: #38d4f0;
+  --color-electric: #1b62b3;
+  --color-electric-bright: #6faef2;
+  --color-electric-deep: #093e78;
+  --color-cyan: #6faef2;
+  --color-lime: #c5f300;
   --color-success: #34d399;
 }
 
@@ -39,7 +40,7 @@
     text-rendering: optimizeLegibility;
     overflow-x: clip;
   }
-  ::selection { background: rgb(59 139 255 / 0.35); color: #fff; }
+  ::selection { background: rgb(9 62 120 / 0.8); color: #fff; }
   :focus-visible {
     outline: 2px solid var(--color-electric-bright);
     outline-offset: 3px;
@@ -67,10 +68,10 @@
   @apply inline-flex min-h-11 items-center justify-center gap-2 rounded-xl px-5 py-2.5 text-sm font-semibold transition-all duration-200 select-none;
 }
 @utility btn-primary {
-  @apply btn bg-electric-deep text-white shadow-[0_8px_30px_-8px_rgb(59_139_255/0.65)] hover:bg-[#2b6be0] hover:-translate-y-0.5;
+  @apply btn bg-lime text-ink-900 shadow-[0_8px_30px_-8px_rgb(197_243_0/0.45)] hover:bg-[#d6ff26] hover:-translate-y-0.5;
 }
 @utility btn-ghost {
-  @apply btn border border-line-strong bg-white/[0.03] text-fg hover:border-electric/60 hover:bg-electric/10;
+  @apply btn border border-lime/60 bg-transparent text-lime hover:border-lime hover:bg-lime/10;
 }
 @utility btn-disabled {
   @apply btn cursor-not-allowed border border-dashed border-line-strong text-subtle;
@@ -88,7 +89,7 @@
 }
 
 @utility text-gradient {
-  background: linear-gradient(100deg, #ffffff 10%, #9cc4ff 55%, #5b9dff 95%);
+  background: linear-gradient(100deg, #ffffff 10%, #a9d0fa 55%, #4f97e8 95%);
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;

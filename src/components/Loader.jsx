@@ -20,7 +20,7 @@ export default function Loader() {
         >
           <svg viewBox="0 0 80 80" aria-hidden="true" className="absolute inset-0 animate-spin [animation-duration:1.6s] motion-reduce:animate-none">
             <circle cx="40" cy="40" r="37" fill="none" stroke="rgb(148 170 220 / 0.15)" strokeWidth="2" />
-            <circle cx="40" cy="40" r="37" fill="none" stroke="#3b8bff" strokeWidth="2" strokeLinecap="round" strokeDasharray="60 200" />
+            <circle cx="40" cy="40" r="37" fill="none" stroke="#c5f300" strokeWidth="2" strokeLinecap="round" strokeDasharray="60 200" />
           </svg>
           <span className="font-display text-xl font-bold text-white">MA</span>
         </motion.div>

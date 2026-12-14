@@ -42,7 +42,7 @@ export default function TechBackground() {
           const dx = a.x - b.x, dy = a.y - b.y;
           const d = Math.hypot(dx, dy);
           if (d < max) {
-            ctx.strokeStyle = `rgba(90, 150, 255, ${0.16 * (1 - d / max)})`;
+            ctx.strokeStyle = `rgba(27, 98, 179, ${0.16 * (1 - d / max)})`;
             ctx.lineWidth = 1;
             ctx.beginPath();
             ctx.moveTo(a.x, a.y);
@@ -52,7 +52,7 @@ export default function TechBackground() {
         }
       }
       for (const n of nodes) {
-        ctx.fillStyle = 'rgba(140, 185, 255, 0.55)';
+        ctx.fillStyle = 'rgba(111, 174, 242, 0.55)';
         ctx.beginPath();
         ctx.arc(n.x, n.y, n.r, 0, Math.PI * 2);
         ctx.fill();
