@@ -28,8 +28,8 @@ export default function Hero() {
   const handleTilt = (e) => {
     if (reduceMotion || e.pointerType !== 'mouse') return;
     const r = e.currentTarget.getBoundingClientRect();
-    tiltY.set(((e.clientX - r.left) / r.width - 0.5) * 14);
-    tiltX.set((0.5 - (e.clientY - r.top) / r.height) * 10);
+    tiltY.set(((e.clientX - r.left) / r.width - 0.5) * 22);
+    tiltX.set((0.5 - (e.clientY - r.top) / r.height) * 14);
   };
   const resetTilt = () => {
     tiltX.set(0);
@@ -107,7 +107,7 @@ export default function Hero() {
           </motion.div>
         </div>
 
-        {/* 3D portrait: the cut-out stands in front of a backdrop panel */}
+        {/* 3D portrait: rim-lit cut-out that tilts over a soft glow */}
         <motion.div
           initial={{ opacity: 0, y: 32 }}
           animate={{ opacity: 1, y: 0 }}
@@ -118,12 +118,7 @@ export default function Hero() {
           className="relative mx-auto w-full max-w-[24rem] self-end sm:max-w-[30rem] lg:max-w-[min(40rem,calc((100svh-7rem)*0.75))]"
         >
           <motion.div className="relative" style={{ rotateX, rotateY, transformStyle: 'preserve-3d' }}>
-            <div aria-hidden="true" className="absolute inset-x-[4%] top-[6%] bottom-[14%] rounded-full bg-electric/45 blur-[90px]" />
-            <div
-              aria-hidden="true"
-              className="absolute inset-x-[7%] top-[24%] -bottom-[8%] rounded-[2.5rem] border border-cyan/30 bg-gradient-to-br from-[#0d56a8] via-electric-deep to-[#06121f] shadow-[30px_30px_60px_-10px_rgb(0_0_0/0.8)]"
-              style={{ transform: 'translateZ(-60px) rotateY(-9deg)' }}
-            />
+            <div aria-hidden="true" className="absolute inset-x-[4%] top-[6%] bottom-[14%] rounded-full bg-electric/55 blur-[90px]" style={{ transform: 'translateZ(-90px)' }} />
             <img
               src={photo800}
               srcSet={`${photo480} 480w, ${photo800} 800w`}
@@ -134,7 +129,7 @@ export default function Hero() {
               fetchPriority="high"
               decoding="async"
               className="relative block h-auto w-full"
-                style={{ transform: 'translateZ(50px)', filter: 'drop-shadow(-22px 18px 24px rgb(0 0 0 / 0.65)) drop-shadow(0 0 2px rgb(111 174 242 / 0.6))' }}
+                style={{ transform: 'translateZ(50px)', filter: 'drop-shadow(-30px 24px 30px rgb(0 0 0 / 0.75)) drop-shadow(0 0 28px rgb(27 98 179 / 0.45))' }}
             />
           </motion.div>
         </motion.div>
