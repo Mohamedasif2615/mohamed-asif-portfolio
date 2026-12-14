@@ -64,6 +64,7 @@ export const skillGroups = [
       { name: 'Java', icon: 'java' },
       { name: 'HTML5', icon: 'html' },
       { name: 'CSS3', icon: 'css' },
+      { name: 'TypeScript', icon: 'typescript' },
     ],
   },
   {
@@ -73,6 +74,7 @@ export const skillGroups = [
     blurb: 'Responsive, accessible interfaces that work on every screen.',
     items: [
       { name: 'React.js', icon: 'react' },
+      { name: 'WCAG Accessibility', icon: 'accessibility' },
       { name: 'Vite', icon: 'vite' },
       { name: 'Responsive Web Design', icon: 'responsive' },
       { name: 'UI/UX Implementation', icon: 'uiux' },
@@ -101,6 +103,20 @@ export const skillGroups = [
     items: [
       { name: 'PostgreSQL', icon: 'postgres' },
       { name: 'Neon', icon: 'neon' },
+      { name: 'Relational Databases', icon: 'datamodel' },
+    ],
+  },
+  {
+    id: 'genai',
+    title: 'Generative AI',
+    icon: 'Brain',
+    blurb: 'Grounded, retrieval-based answers built on Google Gemini.',
+    items: [
+      { name: 'RAG', icon: 'rag' },
+      { name: 'ChromaDB', icon: 'vectordb' },
+      { name: 'Semantic Search', icon: 'search' },
+      { name: 'Google Gemini API', icon: 'gemini' },
+      { name: 'Google GenAI SDK', icon: 'gemini' },
     ],
   },
   {
@@ -128,6 +144,9 @@ export const skillGroups = [
       { name: 'Vercel', icon: 'vercel' },
       { name: 'Render', icon: 'render' },
       { name: 'Cloudflare', icon: 'cloudflare' },
+      { name: 'Version Control', icon: 'git' },
+      { name: 'CI/CD', icon: 'cicd' },
+      { name: 'Streamlit', icon: 'streamlit' },
     ],
   },
 ];

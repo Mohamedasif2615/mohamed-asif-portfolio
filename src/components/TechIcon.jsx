@@ -1,13 +1,13 @@
 import {
   SiJavascript, SiPython, SiHtml5, SiCss, SiReact, SiVite, SiNodedotjs, SiExpress,
   SiPostgresql, SiNeon, SiJsonwebtokens, SiGit, SiGithub, SiPostman, SiVercel,
-  SiRender, SiCloudflare, SiStreamlit, SiGooglegemini,
+  SiRender, SiCloudflare, SiStreamlit, SiGooglegemini, SiTypescript,
 } from 'react-icons/si';
 import { FaJava } from 'react-icons/fa6';
 import { VscVscode } from 'react-icons/vsc';
 import {
   Smartphone, PenTool, Globe, Webhook, ListChecks, UserCog, ChartColumn,
-  ChartPie, Network, LayoutDashboard,
+  ChartPie, Network, LayoutDashboard, Accessibility, RefreshCw, Search, BookOpenText,
 } from 'lucide-react';
 
 /* Brand marks use their official colours where they read well on navy;
@@ -35,6 +35,11 @@ const registry = {
   streamlit: { Icon: SiStreamlit, color: '#FF4B4B' },
   gemini: { Icon: SiGooglegemini, color: '#8E75F0' },
   vectordb: { Icon: Network, color: '#6AA8FF' },
+  typescript: { Icon: SiTypescript, color: '#4A90E2' },
+  accessibility: { Icon: Accessibility, color: '#6FAEF2' },
+  cicd: { Icon: RefreshCw, color: '#6FAEF2' },
+  search: { Icon: Search, color: '#6FAEF2' },
+  rag: { Icon: BookOpenText, color: '#6FAEF2' },
   // Concepts (no official logo) — rendered with neutral line icons
   responsive: { Icon: Smartphone, color: '#6AA8FF' },
   uiux: { Icon: PenTool, color: '#6AA8FF' },

@@ -9,8 +9,9 @@ import { skillGroups } from '../data/portfolio';
 const spans = {
   languages: 'lg:col-span-2',
   frontend: 'lg:col-span-2',
-  backend: 'lg:col-span-2 lg:row-span-2',
+  backend: 'lg:col-span-2',
   databases: 'lg:col-span-2',
+  genai: 'lg:col-span-2',
   dataviz: 'lg:col-span-2',
   tools: 'lg:col-span-6',
 };
