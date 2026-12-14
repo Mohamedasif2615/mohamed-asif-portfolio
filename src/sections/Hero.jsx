@@ -94,7 +94,7 @@ export default function Hero() {
           initial={{ opacity: 0, y: 24 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, delay: 0.3, ease }}
-          className="relative mx-auto w-full max-w-[22rem] self-end sm:max-w-[26rem] lg:max-w-[min(34rem,calc((100svh-7rem)*0.647))]"
+          className="relative mx-auto w-full max-w-[22rem] self-end sm:max-w-[26rem] lg:max-w-[min(34rem,calc((100svh-7rem)*0.775))]"
         >
           <div aria-hidden="true" className="absolute inset-x-[10%] top-[10%] bottom-[20%] rounded-full bg-electric/30 blur-[80px]" />
           <img
@@ -103,7 +103,7 @@ export default function Hero() {
             sizes="(min-width: 1024px) 512px, (min-width: 640px) 416px, 352px"
             alt="Mohamed Asif A in a navy suit"
             width="634"
-            height="980"
+            height="818"
             fetchPriority="high"
             decoding="async"
             className="relative block h-auto w-full"
