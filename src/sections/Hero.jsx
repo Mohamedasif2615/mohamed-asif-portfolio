@@ -97,6 +97,11 @@ export default function Hero() {
           className="relative mx-auto w-full max-w-[22rem] self-end sm:max-w-[26rem] lg:self-start lg:max-w-[min(34rem,calc((100svh-8.5rem)*0.775))]"
         >
           <div aria-hidden="true" className="absolute inset-x-[10%] top-[10%] bottom-[20%] rounded-full bg-electric/30 blur-[80px]" />
+          {/* Soft studio backdrop: hides the animated dots behind the portrait */}
+          <div
+            aria-hidden="true"
+            className="absolute -inset-x-[12%] -top-[6%] -bottom-[4%] bg-[radial-gradient(ellipse_62%_58%_at_50%_42%,#143a6b_0%,#0d2140_45%,#0b0b0c_100%)] [mask-image:radial-gradient(ellipse_70%_66%_at_50%_46%,#000_55%,transparent_100%)]"
+          />
           <img
             src={photo800}
             srcSet={`${photo480} 480w, ${photo800} 634w`}
