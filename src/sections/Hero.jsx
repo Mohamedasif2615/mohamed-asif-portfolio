@@ -94,7 +94,7 @@ export default function Hero() {
           initial={{ opacity: 0, y: 24 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, delay: 0.3, ease }}
-          className="relative mx-auto w-full max-w-[22rem] self-end sm:max-w-[26rem] lg:max-w-[min(34rem,calc((100svh-7rem)*0.775))]"
+          className="relative mx-auto w-full max-w-[22rem] self-end sm:max-w-[26rem] lg:self-start lg:max-w-[min(34rem,calc((100svh-8.5rem)*0.775))]"
         >
           <div aria-hidden="true" className="absolute inset-x-[10%] top-[10%] bottom-[20%] rounded-full bg-electric/30 blur-[80px]" />
           <img
@@ -106,7 +106,7 @@ export default function Hero() {
             height="818"
             fetchPriority="high"
             decoding="async"
-            className="relative block h-auto w-full"
+            className="relative block h-auto w-full [mask-image:linear-gradient(to_bottom,#000_86%,transparent)]"
           />
         </motion.div>
       </div>
