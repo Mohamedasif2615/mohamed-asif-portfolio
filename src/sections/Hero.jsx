@@ -5,6 +5,7 @@ import SocialIcons from '../components/SocialIcons';
 import { profile } from '../data/portfolio';
 import photo480 from '../assets/mohamed-asif-cutout-480.webp';
 import photo800 from '../assets/mohamed-asif-cutout-800.webp';
+import photo1268 from '../assets/mohamed-asif-cutout-1268.webp';
 
 const ease = [0.22, 1, 0.36, 1];
 const item = (delay) => ({
@@ -104,7 +105,7 @@ export default function Hero() {
           />
           <img
             src={photo800}
-            srcSet={`${photo480} 480w, ${photo800} 634w`}
+            srcSet={`${photo480} 480w, ${photo800} 634w, ${photo1268} 1268w`}
             sizes="(min-width: 1024px) 512px, (min-width: 640px) 416px, 352px"
             alt="Mohamed Asif A in a navy suit"
             width="634"
