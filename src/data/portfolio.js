@@ -211,7 +211,7 @@ export const moreProjects = [
     category: 'AI Application',
     subtitle: 'Question answering over lecture transcripts',
     description:
-      'A local Retrieval-Augmented Generation (RAG) app that indexes captioned YouTube lectures and answers questions with timestamped citations.',
+      'A deployed Retrieval-Augmented Generation (RAG) app that indexes YouTube lectures and answers questions with timestamped citations.',
     stack: [
       { name: 'Python', icon: 'python' },
       { name: 'Streamlit', icon: 'streamlit' },
@@ -225,7 +225,7 @@ export const moreProjects = [
       'Searches the current video or all indexed videos.',
     ],
     githubUrl: 'https://github.com/Mohamedasif2615/YouTube-Lecture-Assistant',
-    liveUrl: null,
+    liveUrl: 'https://youtube-lecture-assistant.streamlit.app',
   },
 ];
 
