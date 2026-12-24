@@ -225,7 +225,7 @@ export const moreProjects = [
       'Searches the current video or all indexed videos.',
     ],
     githubUrl: 'https://github.com/Mohamedasif2615/YouTube-Lecture-Assistant',
-    liveUrl: 'https://youtube-lecture-assistant-1.onrender.com',
+    liveUrl: 'https://youtube-lecture-assistant-2.onrender.com',
   },
 ];
 
